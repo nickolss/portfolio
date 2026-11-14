@@ -34,7 +34,7 @@ A junior-to-mid backend/DevOps developer who already runs three small products i
 
 ## Evidence on Hand
 
-- **Experience:** Inpower Br, São Paulo: Intern (Oct 2025), Junior Developer Assistant (Nov 2025), Senior Developer Assistant (Jun 2026 → present).
+- **Experience:** Inpower Br, São Paulo: Intern (Oct 2025), Junior Developer Assistant (Nov 2025 → Jun 2026), Senior Developer Assistant (Jun → Oct 2026), Junior Development Analyst (Sep 2026 → present, per LinkedIn on 14/11/2026).
 - **Education:** FATEC Zona Leste (ADS, 2025 → 2026), ETEC Zona Leste (technical, 2022 → 2024), IBM P-Tech alumni.
 - **Certifications:** as listed in the current page (LGPD/Senai, IBM, Solyd, FATEC article, FIAP Cybersecurity, Golang/Udemy; Kubernetes in progress).
 - **Products in production (shown prominently, confirmed 14/11/2026):**
