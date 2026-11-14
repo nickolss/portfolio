@@ -44,7 +44,7 @@ A junior-to-mid backend/DevOps developer who already runs three small products i
 - **Writing:** TabNews tutorial (PT) on getting PNCP tenders as JSON with Python; dev.to article (EN) on Proxmox VMs with Terraform and cloud-init.
 - **Highlights (confirmed 14/11/2026):**
   - ScoreLyne — IBM SkillsBuild AI Experiential Learning Lab (2026), team with Carlos Eduardo Fernandes and Endrigo Gustavo; built with IBM Bob. Live at https://score-lyne.vercel.app, code at github.com/nickolss/ScoreLyne.
-  - Second Vision — final project at Etec ZL, continued at Fatec ZL; presented in English at IBM (Nov 2024), 16th FETEPS, TV Alesp interview, Centro Paula Souza at SPIW 2026. Official repo github.com/second-vision/Second-Vision (code split across branches: mobile, GattServer*, Cases).
+  - Second Vision — final project at Etec ZL, continued at Fatec ZL; 2nd place overall at the 16th FETEPS (CPS news, 3 Oct 2025: https://www.cps.sp.gov.br/grande-vencedor-da-16a-feteps-e-da-etec-de-ribeirao-pires/ — the article credits Gustavo, Pedro and Tiago by name), presented in English at IBM (Nov 2024), TV Alesp interview, Centro Paula Souza at SPIW 2026. Official repo github.com/second-vision/Second-Vision (code split across branches: mobile, GattServer*, Cases).
   - HAE System (Fatec ZL, 2025) — used by Fatec ZL professors for a period, now out of use; a refactor and relaunch is planned. Repos front-hae and back-hae. The old Render demo is suspended: do not link it.
 - **Other projects:** Mirai (Android, React Native/Expo/Firebase; store link pending from the owner), ArchWizard. personal_rag is private and must not be linked.
 - **Absent, never fabricate:** user counts, revenue, customers, testimonials, stars. The products have no paying customers yet.

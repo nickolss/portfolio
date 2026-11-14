@@ -77,6 +77,14 @@ const copy = {
         sHighlights: 'destaques',
         highlights: [
             {
+                name: 'Second Vision',
+                context: '2º lugar geral na 16ª FETEPS (Centro Paula Souza, 2025) · TCC na Etec Zona Leste',
+                what: 'Dispositivo vestível que ajuda pessoas com deficiência visual',
+                description: 'Um Raspberry Pi 5 com câmera detecta objetos perigosos e lê placas em tempo real e manda os avisos para um app mobile. Ficou em 2º lugar geral entre os projetos premiados da 16ª FETEPS, a feira tecnológica das Etecs e Fatecs. Também foi apresentado em inglês no prédio da IBM (2024), em entrevista na TV Alesp e pelo Centro Paula Souza na São Paulo Innovation Week 2026. Feito com Gustavo Ventieri, Pedro Araújo e Tiago Bryan.',
+                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
+                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
+            },
+            {
                 name: 'ScoreLyne',
                 context: 'IBM SkillsBuild · Laboratório de Aprendizagem Experiencial em IA · 2026',
                 what: 'Score de crédito alternativo a partir de dados de telefonia',
@@ -86,14 +94,6 @@ const copy = {
                     { label: 'score-lyne.vercel.app', href: 'https://score-lyne.vercel.app' },
                     { label: 'código', href: 'https://github.com/nickolss/ScoreLyne' },
                 ],
-            },
-            {
-                name: 'Second Vision',
-                context: 'TCC na Etec Zona Leste, evoluído na Fatec ZL · 2024 → 2026',
-                what: 'Dispositivo vestível que ajuda pessoas com deficiência visual',
-                description: 'Um Raspberry Pi 5 com câmera detecta objetos perigosos e lê placas em tempo real e manda os avisos para um app mobile. Apresentado em inglês no prédio da IBM (2024), na 16ª FETEPS, em entrevista na TV Alesp e pelo Centro Paula Souza na São Paulo Innovation Week 2026. Feito com Gustavo Ventieri, Pedro Araújo e Tiago Bryan.',
-                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
-                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
             },
             {
                 name: 'Sistema de HAEs',
@@ -183,6 +183,14 @@ const copy = {
         sHighlights: 'highlights',
         highlights: [
             {
+                name: 'Second Vision',
+                context: '2nd place overall at the 16th FETEPS (Centro Paula Souza, 2025) · final project at Etec Zona Leste',
+                what: 'A wearable device that helps visually impaired people',
+                description: "A Raspberry Pi 5 with a camera detects dangerous objects and reads street signs in real time, then sends alerts to a mobile app. It took 2nd place overall among the award-winning projects at the 16th FETEPS, the technology fair of São Paulo's state technical schools and colleges. It was also presented in English at IBM's office (2024), in an interview on TV Alesp, and by Centro Paula Souza at São Paulo Innovation Week 2026. Built with Gustavo Ventieri, Pedro Araújo and Tiago Bryan.",
+                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
+                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
+            },
+            {
                 name: 'ScoreLyne',
                 context: 'IBM SkillsBuild · AI Experiential Learning Lab · 2026',
                 what: 'Alternative credit scoring from telecom data',
@@ -192,14 +200,6 @@ const copy = {
                     { label: 'score-lyne.vercel.app', href: 'https://score-lyne.vercel.app' },
                     { label: 'code', href: 'https://github.com/nickolss/ScoreLyne' },
                 ],
-            },
-            {
-                name: 'Second Vision',
-                context: 'Final project at Etec Zona Leste, continued at Fatec ZL · 2024 → 2026',
-                what: 'A wearable device that helps visually impaired people',
-                description: "A Raspberry Pi 5 with a camera detects dangerous objects and reads street signs in real time, then sends alerts to a mobile app. Presented in English at IBM's office (2024), at the 16th FETEPS, in an interview on TV Alesp, and by Centro Paula Souza at São Paulo Innovation Week 2026. Built with Gustavo Ventieri, Pedro Araújo and Tiago Bryan.",
-                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
-                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
             },
             {
                 name: 'HAE System',
