@@ -41,7 +41,7 @@ A junior-to-mid backend/DevOps developer who already runs three small products i
   - Obralerta — e-mail alerts of Brazilian public works tenders from PNCP data, free weekly plan and R$ 97/month plan. https://obralerta.nickolasmaia.com.br
   - Licitapi — Apify Store Actor that returns open public works tenders from PNCP as JSON, pay per result. https://apify.com/nickolss/brazil-public-works-tenders
   - Rackplinth — Terraform + Ansible starter kit for Proxmox, sold on Gumroad (US$ 39), with the free MIT Rackplinth Lite. https://rackplinth.nickolasmaia.com.br · https://github.com/nickolss/rackplinth-lite
-- **Writing:** TabNews tutorial (PT) on getting PNCP tenders as JSON with Python; dev.to article (EN) on Proxmox VMs with Terraform and cloud-init.
+- **Writing:** TabNews tutorial (PT, PNCP as JSON) and dev.to article (EN, Proxmox + Terraform). Shown as links inside Licitapi and Rackplinth, not as a separate section (owner decision, 14/11/2026).
 - **Highlights (confirmed 14/11/2026):**
   - ScoreLyne — IBM SkillsBuild AI Experiential Learning Lab (2026), team with Carlos Eduardo Fernandes and Endrigo Gustavo; built with IBM Bob. Live at https://score-lyne.vercel.app, code at github.com/nickolss/ScoreLyne.
   - Second Vision — final project at Etec ZL, continued at Fatec ZL; 2nd place overall at the 16th FETEPS (CPS news, 3 Oct 2025: https://www.cps.sp.gov.br/grande-vencedor-da-16a-feteps-e-da-etec-de-ribeirao-pires/ — the article credits Gustavo, Pedro and Tiago by name), presented in English at IBM (Nov 2024), TV Alesp interview, Centro Paula Souza at SPIW 2026. Official repo github.com/second-vision/Second-Vision (code split across branches: mobile, GattServer*, Cases).

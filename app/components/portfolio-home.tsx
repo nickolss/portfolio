@@ -21,7 +21,6 @@ const copy = {
         productsIntro: 'Três produtos que construí, coloquei em produção e mantenho sozinho. O Obralerta e a landing do Rackplinth rodam na minha VPS com Docker e deploy automático pelo GitHub Actions; a Licitapi roda na nuvem da Apify.',
         live: 'no ar',
         launched: 'lançado em nov 2026',
-        sWriting: 'textos publicados',
         sExperience: 'experiência',
         sProjects: 'outros projetos',
         sSkills: 'habilidades',
@@ -61,7 +60,10 @@ const copy = {
                 what: 'Dados de licitações de obras em JSON, na Apify Store',
                 description: 'Actor que consulta o PNCP na hora, descarta compras que não são obra, classifica cada licitação (pavimentação, saneamento, reforma…) e devolve valor, órgão, cidade e prazo. Cobrança por resultado entregue.',
                 stack: ['Python', 'Apify', 'PNCP API'],
-                links: [{ label: 'apify.com/nickolss', href: 'https://apify.com/nickolss/brazil-public-works-tenders' }],
+                links: [
+                    { label: 'apify.com/nickolss', href: 'https://apify.com/nickolss/brazil-public-works-tenders' },
+                    { label: 'tutorial no TabNews', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
+                ],
             },
             {
                 name: 'Rackplinth',
@@ -71,6 +73,7 @@ const copy = {
                 links: [
                     { label: 'rackplinth.nickolasmaia.com.br', href: 'https://rackplinth.nickolasmaia.com.br' },
                     { label: 'rackplinth-lite (MIT)', href: 'https://github.com/nickolss/rackplinth-lite' },
+                    { label: 'artigo no dev.to', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
                 ],
             },
         ],
@@ -107,10 +110,6 @@ const copy = {
                 ],
             },
         ],
-        writing: [
-            { title: 'Como obter licitações de obras públicas do PNCP em JSON (com Python)', where: 'TabNews', lang: 'PT', date: 'nov 2026', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
-            { title: 'From a bare Proxmox host to Debian VMs in one command, with Terraform and cloud-init', where: 'dev.to', lang: 'EN', date: 'nov 2026', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
-        ],
         projects: [
             { name: 'mirai', subtitle: 'App Android de avaliação TRL', description: 'App em React Native com Expo e Firebase que guia um questionário para medir o Nível de Maturidade Tecnológica (TRL) de um projeto e guarda o histórico das avaliações.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
             { name: 'arch-wizard', subtitle: 'Instalador interativo do Arch Linux', description: 'Script em Shell que automatiza a instalação do Arch Linux: escolha do disco, nomes e configuração do sistema em poucos passos.', href: 'https://github.com/nickolss/ArchWizard', lang: 'Shell' },
@@ -127,7 +126,6 @@ const copy = {
         productsIntro: 'Three products I built, shipped and run on my own. Obralerta and the Rackplinth landing page run on my VPS with Docker and automatic deploys from GitHub Actions; Licitapi runs on the Apify cloud.',
         live: 'live',
         launched: 'launched nov 2026',
-        sWriting: 'writing',
         sExperience: 'experience',
         sProjects: 'other projects',
         sSkills: 'skills',
@@ -167,7 +165,10 @@ const copy = {
                 what: 'Public works tender data as JSON, on the Apify Store',
                 description: 'An Actor that queries PNCP live, drops purchases that are not construction work, classifies each tender (paving, sanitation, renovation…) and returns value, buyer, city and deadline. Priced per result delivered.',
                 stack: ['Python', 'Apify', 'PNCP API'],
-                links: [{ label: 'apify.com/nickolss', href: 'https://apify.com/nickolss/brazil-public-works-tenders' }],
+                links: [
+                    { label: 'apify.com/nickolss', href: 'https://apify.com/nickolss/brazil-public-works-tenders' },
+                    { label: 'tutorial on TabNews (PT)', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
+                ],
             },
             {
                 name: 'Rackplinth',
@@ -177,6 +178,7 @@ const copy = {
                 links: [
                     { label: 'rackplinth.nickolasmaia.com.br', href: 'https://rackplinth.nickolasmaia.com.br' },
                     { label: 'rackplinth-lite (MIT)', href: 'https://github.com/nickolss/rackplinth-lite' },
+                    { label: 'article on dev.to', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
                 ],
             },
         ],
@@ -212,10 +214,6 @@ const copy = {
                     { label: 'back-hae', href: 'https://github.com/nickolss/back-hae' },
                 ],
             },
-        ],
-        writing: [
-            { title: 'Como obter licitações de obras públicas do PNCP em JSON (com Python)', where: 'TabNews', lang: 'PT', date: 'nov 2026', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
-            { title: 'From a bare Proxmox host to Debian VMs in one command, with Terraform and cloud-init', where: 'dev.to', lang: 'EN', date: 'nov 2026', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
         ],
         projects: [
             { name: 'mirai', subtitle: 'Android TRL assessment app', description: 'React Native app with Expo and Firebase that walks through a questionnaire to rate a project\'s Technology Readiness Level (TRL) and keeps a history of assessments.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
@@ -600,28 +598,6 @@ export default function PortfolioHome() {
                                     </article>
                                 ))}
                             </div>
-                        </section>
-
-                        {/* writing */}
-                        <section aria-labelledby="writing">
-                            <h2 id="writing" className="font-mono text-xs uppercase tracking-[0.16em] text-[#a1a1aa] mb-6">
-                                <span className="text-[#22d3ee]" aria-hidden>{'// '}</span>
-                                {T.sWriting}
-                            </h2>
-                            <ul className="flex flex-col gap-5">
-                                {T.writing.map(w => (
-                                    <li key={w.href}>
-                                        <a href={w.href} target="_blank" rel="noreferrer" lang={w.lang === 'PT' ? 'pt-BR' : 'en'} className="group flex flex-col gap-1">
-                                            <span className="text-[15px] leading-snug text-[#e4e4e7] group-hover:text-[#22d3ee] transition-colors">
-                                                {w.title} <ArrowUpRight className="text-[#8a8a93] group-hover:text-[#22d3ee]" />
-                                            </span>
-                                            <span className="font-mono text-[11px] text-[#8a8a93]">
-                                                {w.where} · {w.lang} · {w.date}
-                                            </span>
-                                        </a>
-                                    </li>
-                                ))}
-                            </ul>
                         </section>
 
                         {/* experience */}
