@@ -23,7 +23,7 @@ const copy = {
         launched: 'lançado em nov 2026',
         sWriting: 'textos publicados',
         sExperience: 'experiência',
-        sProjects: 'projetos acadêmicos e pessoais',
+        sProjects: 'outros projetos',
         sSkills: 'habilidades',
         sDevops: 'foco devops',
         sEducation: 'formação',
@@ -74,17 +74,46 @@ const copy = {
                 ],
             },
         ],
+        sHighlights: 'destaques',
+        highlights: [
+            {
+                name: 'ScoreLyne',
+                context: 'IBM SkillsBuild · Laboratório de Aprendizagem Experiencial em IA · 2026',
+                what: 'Score de crédito alternativo a partir de dados de telefonia',
+                description: 'Projeto em equipe com Carlos Eduardo Fernandes e Endrigo Gustavo, dentro do programa da IBM. Com a autorização do cliente, o histórico de quem paga a conta do celular em dia vira um score complementar para bancos e fintechs, pensado para autônomos e informais sem histórico bancário. Construído com o apoio do IBM Bob, com atenção à LGPD e à supervisão humana nas decisões de crédito.',
+                stack: ['Python', 'FastAPI', 'scikit-learn', 'PostgreSQL', 'Next.js', 'TypeScript'],
+                links: [
+                    { label: 'score-lyne.vercel.app', href: 'https://score-lyne.vercel.app' },
+                    { label: 'código', href: 'https://github.com/nickolss/ScoreLyne' },
+                ],
+            },
+            {
+                name: 'Second Vision',
+                context: 'TCC na Etec Zona Leste, evoluído na Fatec ZL · 2024 → 2026',
+                what: 'Dispositivo vestível que ajuda pessoas com deficiência visual',
+                description: 'Um Raspberry Pi 5 com câmera detecta objetos perigosos e lê placas em tempo real e manda os avisos para um app mobile. Apresentado em inglês no prédio da IBM (2024), na 16ª FETEPS, em entrevista na TV Alesp e pelo Centro Paula Souza na São Paulo Innovation Week 2026. Feito com Gustavo Ventieri, Pedro Araújo e Tiago Bryan.',
+                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
+                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
+            },
+            {
+                name: 'Sistema de HAEs',
+                context: 'Fatec Zona Leste · 2025',
+                what: 'Gestão das Horas de Atividades Específicas dos professores',
+                description: 'Substituiu um fluxo manual e foi usado pelos professores da Fatec ZL por um período. Feito com Endrigo Gustavo e Gustavo Ventieri. Minha parte: integrar o front em React/TypeScript com a API em Java/Spring Boot, cuidar do PostgreSQL e montar o CI/CD no GitHub Actions com Hadolint, Trivy e ESLint, incluindo a migração do back-end de Node.js para Java.',
+                stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
+                links: [
+                    { label: 'front-hae', href: 'https://github.com/nickolss/front-hae' },
+                    { label: 'back-hae', href: 'https://github.com/nickolss/back-hae' },
+                ],
+            },
+        ],
         writing: [
             { title: 'Como obter licitações de obras públicas do PNCP em JSON (com Python)', where: 'TabNews', lang: 'PT', date: 'nov 2026', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
             { title: 'From a bare Proxmox host to Debian VMs in one command, with Terraform and cloud-init', where: 'dev.to', lang: 'EN', date: 'nov 2026', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
         ],
         projects: [
-            { name: 'mirai', subtitle: 'Plataforma de Avaliação TRL', description: 'Avaliação de Nível de Maturidade Tecnológica para melhorar a governança e a qualidade das decisões em times de inovação.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
-            { name: 'second-vision', subtitle: 'Dispositivo de Visão Assistida', description: 'Microcomputador com câmera que detecta obstáculos em tempo real e dispara alertas via app mobile para deficientes visuais.', href: 'https://github.com/nickolss/Second-Vision', lang: 'Python' },
-            { name: 'personal_rag', subtitle: 'Assistente de IA e Produtividade', description: 'Assistente Python + Markdown para organizar contexto e melhorar produtividade com fluxos de recuperação de informação.', href: 'https://github.com/nickolss/personal_rag', lang: 'Python' },
-            { name: 'front-hae', subtitle: 'Frontend de Gestão Acadêmica', description: 'Frontend TypeScript para operações da FATEC, parte do sistema end-to-end back-hae/front-hae.', href: 'https://github.com/nickolss/front-hae', lang: 'TypeScript' },
-            { name: 'back-hae', subtitle: 'Backend de Gestão Acadêmica', description: 'Backend Java/Spring Boot para a FATEC com gestão completa de fluxos acadêmicos e API RESTful.', href: 'https://github.com/nickolss/back-hae', lang: 'Java' },
-            { name: 'arch-wizard', subtitle: 'Toolkit de Automação Linux', description: 'Shell scripts e automação CLI para ambientes Linux demonstrando raciocínio de infraestrutura.', href: 'https://github.com/nickolss/ArchWizard', lang: 'Shell' },
+            { name: 'mirai', subtitle: 'App Android de avaliação TRL', description: 'App em React Native com Expo e Firebase que guia um questionário para medir o Nível de Maturidade Tecnológica (TRL) de um projeto e guarda o histórico das avaliações.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
+            { name: 'arch-wizard', subtitle: 'Instalador interativo do Arch Linux', description: 'Script em Shell que automatiza a instalação do Arch Linux: escolha do disco, nomes e configuração do sistema em poucos passos.', href: 'https://github.com/nickolss/ArchWizard', lang: 'Shell' },
         ],
         statusBlock: ['$UPTIME = ∞', '$MODE   = building', '$STATUS = working'],
         footer: '$ sair 0',
@@ -100,7 +129,7 @@ const copy = {
         launched: 'launched nov 2026',
         sWriting: 'writing',
         sExperience: 'experience',
-        sProjects: 'academic and personal projects',
+        sProjects: 'other projects',
         sSkills: 'skills',
         sDevops: 'devops focus',
         sEducation: 'education',
@@ -151,17 +180,46 @@ const copy = {
                 ],
             },
         ],
+        sHighlights: 'highlights',
+        highlights: [
+            {
+                name: 'ScoreLyne',
+                context: 'IBM SkillsBuild · AI Experiential Learning Lab · 2026',
+                what: 'Alternative credit scoring from telecom data',
+                description: "A team project with Carlos Eduardo Fernandes and Endrigo Gustavo inside IBM's program. With the customer's consent, a history of paying the phone bill on time becomes a complementary score for banks and fintechs, aimed at self-employed and informal workers with no banking history. Built with the help of IBM Bob, with care for LGPD and human oversight of credit decisions.",
+                stack: ['Python', 'FastAPI', 'scikit-learn', 'PostgreSQL', 'Next.js', 'TypeScript'],
+                links: [
+                    { label: 'score-lyne.vercel.app', href: 'https://score-lyne.vercel.app' },
+                    { label: 'code', href: 'https://github.com/nickolss/ScoreLyne' },
+                ],
+            },
+            {
+                name: 'Second Vision',
+                context: 'Final project at Etec Zona Leste, continued at Fatec ZL · 2024 → 2026',
+                what: 'A wearable device that helps visually impaired people',
+                description: "A Raspberry Pi 5 with a camera detects dangerous objects and reads street signs in real time, then sends alerts to a mobile app. Presented in English at IBM's office (2024), at the 16th FETEPS, in an interview on TV Alesp, and by Centro Paula Souza at São Paulo Innovation Week 2026. Built with Gustavo Ventieri, Pedro Araújo and Tiago Bryan.",
+                stack: ['Python', 'OpenCV', 'YOLO', 'Tesseract', 'Raspberry Pi', 'React Native'],
+                links: [{ label: 'second-vision/Second-Vision', href: 'https://github.com/second-vision/Second-Vision' }],
+            },
+            {
+                name: 'HAE System',
+                context: 'Fatec Zona Leste · 2025',
+                what: "Managing professors' extra-activity hours (HAE)",
+                description: 'Replaced a manual process and was used by Fatec ZL professors for a period. Built with Endrigo Gustavo and Gustavo Ventieri. My part: wiring the React/TypeScript front end to the Java/Spring Boot API, running PostgreSQL, and building CI/CD on GitHub Actions with Hadolint, Trivy and ESLint, including migrating the back end from Node.js to Java.',
+                stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
+                links: [
+                    { label: 'front-hae', href: 'https://github.com/nickolss/front-hae' },
+                    { label: 'back-hae', href: 'https://github.com/nickolss/back-hae' },
+                ],
+            },
+        ],
         writing: [
             { title: 'Como obter licitações de obras públicas do PNCP em JSON (com Python)', where: 'TabNews', lang: 'PT', date: 'nov 2026', href: 'https://www.tabnews.com.br/mayaa/como-obter-licitacoes-de-obras-publicas-do-pncp-em-json-com-python' },
             { title: 'From a bare Proxmox host to Debian VMs in one command, with Terraform and cloud-init', where: 'dev.to', lang: 'EN', date: 'nov 2026', href: 'https://dev.to/nickolss/from-a-bare-proxmox-host-to-debian-vms-in-one-command-with-terraform-and-cloud-init-43kj' },
         ],
         projects: [
-            { name: 'mirai', subtitle: 'TRL Evaluation Platform', description: 'Technology Readiness Level assessment improving project governance and decision quality for innovation teams.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
-            { name: 'second-vision', subtitle: 'Assistive Vision Device (TCC)', description: 'Microcomputer + camera system that detects obstacles in real time and triggers audio alerts via mobile app.', href: 'https://github.com/nickolss/Second-Vision', lang: 'Python' },
-            { name: 'personal_rag', subtitle: 'Generative AI Productivity Assistant', description: 'Python + Markdown assistant to organize context and improve productivity with retrieval-based workflows.', href: 'https://github.com/nickolss/personal_rag', lang: 'Python' },
-            { name: 'front-hae', subtitle: 'Academic Management Frontend', description: 'TypeScript frontend for FATEC operations, part of the end-to-end back-hae/front-hae system.', href: 'https://github.com/nickolss/front-hae', lang: 'TypeScript' },
-            { name: 'back-hae', subtitle: 'Academic Management Backend', description: 'Java/Spring Boot backend for FATEC combining complete academic workflow management with a clean RESTful API.', href: 'https://github.com/nickolss/back-hae', lang: 'Java' },
-            { name: 'arch-wizard', subtitle: 'Linux Automation Toolkit', description: 'Shell scripts and CLI automation for Linux environments showcasing infrastructure thinking.', href: 'https://github.com/nickolss/ArchWizard', lang: 'Shell' },
+            { name: 'mirai', subtitle: 'Android TRL assessment app', description: 'React Native app with Expo and Firebase that walks through a questionnaire to rate a project\'s Technology Readiness Level (TRL) and keeps a history of assessments.', href: 'https://github.com/nickolss/Mirai', lang: 'TypeScript' },
+            { name: 'arch-wizard', subtitle: 'Interactive Arch Linux installer', description: 'A Shell script that automates installing Arch Linux: pick the disk, set names and configure the system in a few steps.', href: 'https://github.com/nickolss/ArchWizard', lang: 'Shell' },
         ],
         statusBlock: ['$UPTIME = ∞', '$MODE   = building', '$STATUS = open to work'],
         footer: '$ exit 0',
@@ -179,11 +237,17 @@ const skills = {
 
 const certifications = [
     { name: 'Kubernetes do Básico ao Avançado', institution: 'Udemy', href: 'https://www.udemy.com/course/kubernetes-do-basico-ao-avancado/', date: null, status: 'progress' as const },
+    { name: 'Make Agentic AI Work for You', institution: 'IBM', date: { pt: 'set 2026', en: 'sep 2026' }, status: 'done' as const },
+    { name: 'Enterprise Design Thinking Practitioner', institution: 'IBM', date: { pt: 'set 2026', en: 'sep 2026' }, status: 'done' as const },
+    { name: 'Certificado de Participação — Sistema de HAE', institution: 'Even3', date: { pt: 'set 2026', en: 'sep 2026' }, status: 'done' as const },
     { name: 'Golang do Zero ao Avançado', institution: 'Udemy', date: { pt: 'jun 2026', en: 'jun 2026' }, status: 'done' as const },
+    { name: 'DevOps', institution: 'Udemy', date: { pt: 'fev 2026', en: 'feb 2026' }, status: 'done' as const },
     { name: 'Cybersecurity', institution: 'FIAP', date: { pt: 'abr 2025', en: 'apr 2025' }, status: 'done' as const },
+    { name: 'Networking Basics', institution: 'Cisco', date: { pt: 'mar 2025', en: 'mar 2025' }, status: 'done' as const },
     { name: 'Certificado de Publicação de Artigo', institution: 'FATEC Zona Leste', date: { pt: 'dez 2024', en: 'dec 2024' }, status: 'done' as const },
     { name: 'Introdução ao Hacking e Pentest 2.0', institution: 'Solyd Offensive Security', date: { pt: 'ago 2024', en: 'aug 2024' }, status: 'done' as const },
     { name: 'Job Application Essentials', institution: 'IBM', date: { pt: 'mar 2024', en: 'mar 2024' }, status: 'done' as const },
+    { name: 'Introdução à Ciência da Computação', institution: 'Fundação Estudar', date: { pt: 'fev 2024', en: 'feb 2024' }, status: 'done' as const },
     { name: 'Privacidade e Proteção de Dados (LGPD)', institution: 'Senai São Paulo', date: { pt: 'ago 2022', en: 'aug 2022' }, status: 'done' as const },
 ];
 
@@ -510,6 +574,32 @@ export default function PortfolioHome() {
                                 ))}
                             </div>
                             <p className="font-mono text-[11px] text-[#8a8a93] mt-3">{T.launched}</p>
+                        </section>
+
+                        {/* highlights */}
+                        <section aria-labelledby="highlights">
+                            <h2 id="highlights" className="font-mono text-xs uppercase tracking-[0.16em] text-[#a1a1aa] mb-6">
+                                <span className="text-[#22d3ee]" aria-hidden>{'// '}</span>
+                                {T.sHighlights}
+                            </h2>
+                            <div className="flex flex-col divide-y divide-[#1f1f23] border-y border-[#1f1f23]">
+                                {T.highlights.map(h => (
+                                    <article key={h.name} className="py-7 grid gap-3 sm:grid-cols-[10rem_1fr] sm:gap-x-8">
+                                        <h3 className="text-xl font-semibold text-white tracking-tight">{h.name}</h3>
+                                        <div className="flex flex-col gap-3 min-w-0">
+                                            <p className="font-mono text-[11px] text-[#22d3ee]">{h.context}</p>
+                                            <p className="text-[15px] font-medium text-[#e4e4e7]">{h.what}</p>
+                                            <p className="text-sm leading-relaxed text-[#a1a1aa] max-w-[65ch]">{h.description}</p>
+                                            <Tags items={h.stack} />
+                                            <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+                                                {(h.links as Link[]).map(l => (
+                                                    <ExternalLink key={l.href} href={l.href}>{l.label}</ExternalLink>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    </article>
+                                ))}
+                            </div>
                         </section>
 
                         {/* writing */}
