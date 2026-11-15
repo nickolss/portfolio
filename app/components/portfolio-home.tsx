@@ -100,11 +100,12 @@ const copy = {
             },
             {
                 name: 'Sistema de HAEs',
-                context: 'Fatec Zona Leste · 2025',
+                context: 'Fatec Zona Leste · 2025, refeito em 2026',
                 what: 'Gestão das Horas de Atividades Específicas dos professores',
-                description: 'Substituiu um fluxo manual e foi usado pelos professores da Fatec ZL por um período. Feito com Endrigo Gustavo e Gustavo Ventieri. Minha parte: integrar o front em React/TypeScript com a API em Java/Spring Boot, cuidar do PostgreSQL e montar o CI/CD no GitHub Actions com Hadolint, Trivy e ESLint, incluindo a migração do back-end de Node.js para Java.',
-                stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
+                description: 'Substituiu um fluxo manual e foi usado pelos professores da Fatec ZL por um período. Em 2026 refiz o sistema e ele voltou ao ar: Spring Boot 4 em Clean Architecture com binário nativo GraalVM, login por cookie HttpOnly com autorização por papel, senhas em BCrypt e pipeline com CodeQL, Grype e gitleaks. A versão original foi feita com Endrigo Gustavo e Gustavo Ventieri; minha parte foi integrar o front em React/TypeScript com a API em Java/Spring Boot, cuidar do PostgreSQL e montar o CI/CD no GitHub Actions com Hadolint, Trivy e ESLint, incluindo a migração do back-end de Node.js para Java.',
+                stack: ['Java', 'Spring Boot', 'GraalVM', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
                 links: [
+                    { label: 'hae-fatec.vercel.app', href: 'https://hae-fatec.vercel.app' },
                     { label: 'front-hae', href: 'https://github.com/nickolss/front-hae' },
                     { label: 'back-hae', href: 'https://github.com/nickolss/back-hae' },
                 ],
@@ -205,11 +206,12 @@ const copy = {
             },
             {
                 name: 'HAE System',
-                context: 'Fatec Zona Leste · 2025',
+                context: 'Fatec Zona Leste · 2025, rebuilt in 2026',
                 what: "Managing professors' extra-activity hours (HAE)",
-                description: 'Replaced a manual process and was used by Fatec ZL professors for a period. Built with Endrigo Gustavo and Gustavo Ventieri. My part: wiring the React/TypeScript front end to the Java/Spring Boot API, running PostgreSQL, and building CI/CD on GitHub Actions with Hadolint, Trivy and ESLint, including migrating the back end from Node.js to Java.',
-                stack: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
+                description: 'Replaced a manual process and was used by Fatec ZL professors for a period. In 2026 I rebuilt it and put it back online: Spring Boot 4 with Clean Architecture as a GraalVM native binary, HttpOnly cookie sessions with role-based authorization, BCrypt passwords, and a pipeline with CodeQL, Grype and gitleaks. The original version was built with Endrigo Gustavo and Gustavo Ventieri; my part was wiring the React/TypeScript front end to the Java/Spring Boot API, running PostgreSQL, and building CI/CD on GitHub Actions with Hadolint, Trivy and ESLint, including migrating the back end from Node.js to Java.',
+                stack: ['Java', 'Spring Boot', 'GraalVM', 'React', 'TypeScript', 'PostgreSQL', 'GitHub Actions'],
                 links: [
+                    { label: 'hae-fatec.vercel.app', href: 'https://hae-fatec.vercel.app' },
                     { label: 'front-hae', href: 'https://github.com/nickolss/front-hae' },
                     { label: 'back-hae', href: 'https://github.com/nickolss/back-hae' },
                 ],
