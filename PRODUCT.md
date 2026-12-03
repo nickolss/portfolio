@@ -38,7 +38,7 @@ A junior-to-mid backend/DevOps developer who already runs three small products i
 - **Education:** FATEC Zona Leste (ADS, 2025 → 2026), ETEC Zona Leste (technical, 2022 → 2024), IBM P-Tech alumni.
 - **Certifications:** LinkedIn list (IBM Agentic AI and Enterprise Design Thinking, Even3 HAE, Udemy Golang and DevOps, FIAP, Cisco, Solyd, Fundação Estudar, Senai LGPD) plus three only on the portfolio (Udemy Kubernetes in progress, IBM Job Application Essentials, FATEC article).
 - **Products in production (shown prominently, confirmed 14/11/2026):**
-  - Obralerta — e-mail alerts of Brazilian public works tenders from PNCP data, free weekly plan and R$ 97/month plan. https://obralerta.nickolasmaia.com.br
+  - Obralerta — e-mail alerts of Brazilian public works tenders from PNCP data, free weekly plan and R$ 97/month plan. https://obralerta.com.br
   - Licitapi — Apify Store Actor that returns open public works tenders from PNCP as JSON, pay per result. https://apify.com/nickolss/brazil-public-works-tenders
   - Rackplinth — Terraform + Ansible starter kit for Proxmox, sold on Gumroad (US$ 39), with the free MIT Rackplinth Lite. https://rackplinth.nickolasmaia.com.br · https://github.com/nickolss/rackplinth-lite
 - **Writing:** TabNews tutorial (PT, PNCP as JSON) and dev.to article (EN, Proxmox + Terraform). Shown as links inside Licitapi and Rackplinth, not as a separate section (owner decision, 14/11/2026).
