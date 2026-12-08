@@ -471,6 +471,13 @@ const certifications = [
     status: "progress" as const,
   },
   {
+    name: "AI Experiential Learning Lab | Brasil",
+    institution: "IBM SkillsBuild",
+    href: "https://skills.yourlearning.ibm.com/certificate/share/3e2ef02374ewogICJvYmplY3RUeXBlIiA6ICJBQ1RJVklUWSIsCiAgImxlYXJuZXJDTlVNIiA6ICIyNDUwNjE2UkVHIiwKICAib2JqZWN0SWQiIDogIlBMQU4tREJBRjkyMjkzNkExIgp917d1b07fde-10",
+    date: { pt: "dez 2026", en: "dec 2026" },
+    status: "done" as const,
+  },
+  {
     name: "Make Agentic AI Work for You",
     institution: "IBM",
     date: { pt: "set 2026", en: "sep 2026" },
