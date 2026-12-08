@@ -501,6 +501,12 @@ const certifications = [
     status: "done" as const,
   },
   {
+    name: "Linux Essentials",
+    institution: "Cisco",
+    date: { pt: "nov 2025", en: "nov 2025" },
+    status: "done" as const,
+  },
+  {
     name: "Cybersecurity",
     institution: "FIAP",
     date: { pt: "abr 2025", en: "apr 2025" },
@@ -534,6 +540,18 @@ const certifications = [
     name: "Introdução à Ciência da Computação",
     institution: "Fundação Estudar",
     date: { pt: "fev 2024", en: "feb 2024" },
+    status: "done" as const,
+  },
+  {
+    name: "Open Source Origin Stories: Hybrid Cloud, AI Ethics and Open Source",
+    institution: "IBM",
+    date: { pt: "jan 2024", en: "jan 2024" },
+    status: "done" as const,
+  },
+  {
+    name: "Cybersecurity Fundamentals",
+    institution: "IBM",
+    date: { pt: "jan 2024", en: "jan 2024" },
     status: "done" as const,
   },
   {
